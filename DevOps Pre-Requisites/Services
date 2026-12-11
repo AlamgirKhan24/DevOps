@@ -1,0 +1,35 @@
+# Day 3 – Linux Services | DevOps Learning
+
+Today, I learned how to manage Linux services using `systemctl` and explored how applications run in the background and start automatically during system boot.
+
+### Commands I Practiced
+
+| Command | Purpose |
+|---|---|
+| `systemctl status httpd` | Check service status |
+| `systemctl start httpd` | Start Apache service |
+| `systemctl stop httpd` | Stop Apache service |
+| `systemctl restart httpd` | Restart a service |
+| `systemctl enable httpd` | Enable automatic startup |
+| `systemctl disable httpd` | Disable automatic startup |
+| `systemctl cat app` | View service configuration |
+| `systemctl status app` | Check Flask app status |
+| `systemctl start app` | Start Flask application |
+| `systemctl enable app` | Start Flask application automatically at boot |
+| `systemctl list-units` | List active system units |
+| `cat /path/to/service-file` | Read service configuration |
+
+### What I Learned
+- Understanding Linux services and systemd.
+- Starting, stopping, and restarting services.
+- Enabling and disabling services at system boot.
+- Managing Apache (`httpd`) and Flask application services.
+- Understanding systemd unit files.
+- Identifying pre-start and post-start scripts.
+- Configuring a Flask service to run automatically after a server restart.
+
+### Learning Outcome
+
+Practiced managing both Apache and Python Flask services and learned how to configure applications to start automatically when a Linux server boots.
+
+**Day 3 of my DevOps learning journey — building practical Linux administration and service management skills, one lab at a time.**
