@@ -1,0 +1,30 @@
+# Day 1 – Linux Basics | DevOps Learning
+
+Today, I completed a hands-on Linux Basics lab. I learned and practiced some essential Linux commands used in everyday server management and DevOps.
+
+### Commands I Practiced
+
+| Command | What I learned |
+|---|---|
+| `whoami` | Check the current user |
+| `id` | Check user ID (UID) and groups |
+| `cat /etc/os-release` | Check OS information |
+| `su - bob` | Switch to another user |
+| `exit` | Return to the previous user |
+| `ssh thor@192.168.1.10` | Connect to a remote server |
+| `sudo ls /root` | Access root directory contents |
+| `wget URL` | Download files |
+| `curl -O URL` | Download files using curl |
+| `pwd` | Show current directory |
+| `ls` | List files and directories |
+| `cd` | Change directory |
+
+### What I Learned
+- How to check Linux OS versions.
+- How to manage users and understand UIDs.
+- How to switch between users.
+- How to connect to remote servers using SSH.
+- How to work with root privileges.
+- How to download files using `wget` and `curl`.
+
+**Learning DevOps step by step. Today was all about building my Linux fundamentals through practical lab exercises.**
