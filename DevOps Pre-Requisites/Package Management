@@ -1,0 +1,32 @@
+# Day 2 – Linux Package Management | DevOps Learning
+
+Today, I learned how to manage software packages in Linux using RPM and DNF package managers. I practiced installing, checking, and removing packages on a CentOS Stream 9 server.
+
+### Commands I Practiced
+
+| Command | Purpose |
+|---|---|
+| `rpm -qa` | List all installed RPM packages |
+| `rpm -qa \| grep ftp` | Search for installed FTP packages |
+| `rpm -ivh /opt/ftp*.rpm` | Install an RPM package |
+| `rpm -e package-name` | Remove an RPM package |
+| `dnf install maven` | Install Maven using DNF |
+| `dnf list installed maven` | Check whether Maven is installed |
+| `mvn -version` | Check Maven version |
+| `dnf remove maven` | Remove Maven |
+| `dnf install maven-3.6.3` | Install a specific Maven version |
+
+### What I Learned
+- Full form and purpose of RPM (Red Hat Package Manager).
+- Installing and removing packages using RPM.
+- Managing software packages with DNF.
+- Checking installed packages and their versions.
+- Installing a specific package version.
+- Understanding root privileges when managing system packages.
+- Difference between RPM and DNF package management.
+
+### Learning Outcome
+
+Gained practical experience in Linux software management, including package installation, removal, version checking, and version-specific installation.
+
+**Day 2 of my DevOps learning journey — exploring Linux package management through hands-on practice.**
